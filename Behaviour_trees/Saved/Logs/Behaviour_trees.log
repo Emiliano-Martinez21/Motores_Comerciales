@@ -7552,3 +7552,1312 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.05-20.42.49:148][798]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 15264.109375
 [2026.12.05-20.42.50:145][801]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.05-20.42.50:145][801]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 15264.773438, Update Interval: 349.515076
+[2026.12.05-20.49.13:492][ 69]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 15648.460938
+[2026.12.05-20.49.14:491][ 72]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-20.49.14:491][ 72]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 15649.125977, Update Interval: 300.694000
+[2026.12.05-20.55.03:498][119]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 15998.470703
+[2026.12.05-20.55.04:498][122]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-20.55.04:498][122]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 15999.135742, Update Interval: 332.269653
+[2026.12.05-20.57.04:315][700]LogContentBrowser: Deferred new asset file creation: BP_Door1
+[2026.12.05-20.57.04:336][700]LogContentBrowser: Creating deferred item: BP_Door1
+[2026.12.05-20.57.04:372][701]LogContentBrowser: Renaming the item being created (Deferred Item: BP_Door1).
+[2026.12.05-20.57.11:496][ 55]LogContentBrowser: Attempting asset rename: BP_Door1 -> BP_LocketDoor
+[2026.12.05-20.57.11:592][ 55]LogUObjectHash: Compacting FUObjectHashTables data took   2.87ms
+[2026.12.05-20.57.11:603][ 55]LogBlueprint: Compiling Blueprint '/Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor'
+[2026.12.05-20.57.11:673][ 55]LogContentBrowser: End creating deferred item BP_Door1
+[2026.12.05-20.57.13:957][148]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor
+[2026.12.05-20.57.42:023][342]LogUObjectHash: Compacting FUObjectHashTables data took   2.19ms
+[2026.12.05-20.57.42:026][342]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/IA/Levels/Aldea' took 0.083
+[2026.12.05-20.57.42:027][342]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/IA/LevelBP/BP_LocketDoor] ([2] browsable assets)...
+[2026.12.05-20.57.42:163][342]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor]
+[2026.12.05-20.57.42:163][342]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/BP_LocketDoor]
+[2026.12.05-20.57.42:178][342]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/IA/LevelBP/BP_LocketDoor_Auto6
+[2026.12.05-20.57.42:178][342]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_LocketDoor_Auto658DCEECB4F596AE9274D05BBEFEC0DAC.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Autosaves/Game/IA/LevelBP/BP_LocketDoor_Auto6.uasset'
+[2026.12.05-20.57.42:178][342]LogFileHelpers: Auto-saving content packages took 0.153
+[2026.12.05-20.59.21:017][827]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-20.59.21:094][827]LogFileHelpers: Saving Package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-20.59.21:095][827]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/IA/LevelBP/BP_LocketDoor] ([2] browsable assets)...
+[2026.12.05-20.59.21:095][827]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/BP_LocketDoor]
+[2026.12.05-20.59.21:104][827]LogSavePackage: Moving output files for package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-20.59.21:104][827]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_LocketDoor62F2272A41D1346B1CFCB58946FA0EF8.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/BP_LocketDoor.uasset'
+[2026.12.05-20.59.21:125][827]LogFileHelpers: InternalPromptForCheckoutAndSave took 108.272 ms (total: 7.22 sec)
+[2026.12.05-20.59.21:228][827]LogContentValidation: Enabled validators:
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-20.59.21:228][827]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-20.59.21:228][827]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-20.59.21:228][827]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-20.59.21:228][827]AssetCheck: /Game/IA/LevelBP/BP_LocketDoor Validating asset
+[2026.12.05-20.59.21:228][827]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-20.59.21:228][827]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-20.59.21:277][827]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.05-20.59.39:779][106]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.05-20.59.39:804][106]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.05-20.59.39:830][107]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.05-20.59.43:013][286]LogContentBrowser: Attempting asset rename: NewMaterial -> M_Red
+[2026.12.05-20.59.43:020][286]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.05-20.59.48:969][370]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/IA/LevelBP/M_Red.M_Red
+[2026.12.05-21.00.32:913][491]LogSlate: Window 'Color Picker' being destroyed
+[2026.12.05-21.01.06:595][812]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 16361.559570
+[2026.12.05-21.01.06:814][822]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-21.01.06:815][822]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16361.759766, Update Interval: 354.312561
+[2026.12.05-21.01.10:723][ 19]LogMaterialEditor: Applying material M_Red
+[2026.12.05-21.01.11:268][ 19]LogUObjectHash: Compacting FUObjectHashTables data took   2.64ms
+[2026.12.05-21.01.13:979][ 19]LogUObjectHash: Compacting FUObjectHashTables data took   5.19ms
+[2026.12.05-21.01.23:018][199]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2026.12.05-21.01.23:881][199]LogSlate: Window 'Save Content' being destroyed
+[2026.12.05-21.01.23:903][199]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.01.24:018][199]LogFileHelpers: Saving Package: /Game/IA/LevelBP/M_Red
+[2026.12.05-21.01.24:018][199]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/IA/LevelBP/M_Red] ([1] browsable assets)...
+[2026.12.05-21.01.24:043][199]OBJ SavePackage:     Rendered thumbnail for [Material /Game/IA/LevelBP/M_Red.M_Red]
+[2026.12.05-21.01.24:043][199]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/M_Red]
+[2026.12.05-21.01.24:043][199]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/IA/LevelBP/M_Red" FILE="../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/M_Red.uasset" SILENT=true
+[2026.12.05-21.01.24:051][199]LogSavePackage: Moving output files for package: /Game/IA/LevelBP/M_Red
+[2026.12.05-21.01.24:051][199]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/M_Red761DA863471B5B1379DD84B244EBBB8B.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/M_Red.uasset'
+[2026.12.05-21.01.24:075][199]LogFileHelpers: InternalPromptForCheckoutAndSave took 172.170 ms (total: 7.39 sec)
+[2026.12.05-21.01.24:176][199]LogContentValidation: Enabled validators:
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.01.24:177][199]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.01.24:177][199]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.01.24:177][199]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.01.24:177][199]AssetCheck: /Game/IA/LevelBP/M_Red Validating asset
+[2026.12.05-21.01.24:178][199]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.01.24:178][199]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.01.24:217][199]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: ================================================
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Total job queries 701, among them cache hits 101 (14.41%), DDC hits 391 (55.78%), Duplicates 34 (4.85%)
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Tracking 544 distinct input hashes that result in 385 distinct outputs (70.77%)
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: RAM used: 4.35 MiB of 819.20 MiB budget. Usage: 0.53%
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Shaders Compiled: 206
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Jobs assigned 206, completed 206 (100%)
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Average time worker was idle: 576.19 s
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Time job spent in pending queue: average 2.01 s, longest 13.25 s
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Job execution time: average 1.49 s, max 6.87 s
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Job life time (pending + execution): average 3.50 s, max 14.76
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Shader code size: total 1.652 MiB, numShaders 222, average 7.621 KiB, min 1.762 KiB, max 21.852 KiB
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 72.61 s
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Jobs were issued in 206 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Average processing rate: 2.84 jobs/sec
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Total thread time: 230.438 s
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Total thread preprocess time: 25.923 s
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Percentage time preprocessing: 11.25%
+[2026.12.05-21.01.40:548][689]LogShaderCompilers: Display: Effective parallelization: 3.17 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.396702
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   12 times, average 3.12 sec, max 4.41 sec, min 1.71 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   20 times, average 2.20 sec, max 3.20 sec, min 1.07 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:            TVelocityPS<EVelocityPassMode::Velocity_Standard> (compiled   11 times, average 1.62 sec, max 2.13 sec, min 0.90 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                                                 FDepthOnlyPS (compiled    5 times, average 1.50 sec, max 1.89 sec, min 0.87 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    1 times, average 1.45 sec, max 1.45 sec, min 1.45 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 19.12% of total time (compiled   20 times, average 2.20 sec, max 3.20 sec, min 1.07 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 16.27% of total time (compiled   12 times, average 3.12 sec, max 4.41 sec, min 1.71 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 16.05% of total time (compiled   44 times, average 0.84 sec, max 1.56 sec, min 0.40 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.14% of total time (compiled   33 times, average 0.71 sec, max 1.35 sec, min 0.30 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 9.68% of total time (compiled   36 times, average 0.62 sec, max 1.46 sec, min 0.32 sec)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: === Material stats ===
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Materials Translated:    192
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Material Total Translate Time: 0.28 s
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Material Translation Only: 0.13 s (46%)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: Material Cache Hits: 25 (13%)
+[2026.12.05-21.01.40:549][689]LogShaderCompilers: Display: ================================================
+[2026.12.05-21.02.05:982][569]LogMaterialEditor: Applying material M_Red
+[2026.12.05-21.02.06:219][569]LogUObjectHash: Compacting FUObjectHashTables data took   2.72ms
+[2026.12.05-21.02.08:136][569]LogUObjectHash: Compacting FUObjectHashTables data took   1.17ms
+[2026.12.05-21.02.16:608][928]LogMaterialEditor: Saving and Compiling material M_Red
+[2026.12.05-21.02.16:613][928]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.02.16:717][928]LogFileHelpers: Saving Package: /Game/IA/LevelBP/M_Red
+[2026.12.05-21.02.16:717][928]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/IA/LevelBP/M_Red] ([1] browsable assets)...
+[2026.12.05-21.02.16:731][928]OBJ SavePackage:     Rendered thumbnail for [Material /Game/IA/LevelBP/M_Red.M_Red]
+[2026.12.05-21.02.16:731][928]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/M_Red]
+[2026.12.05-21.02.16:731][928]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/IA/LevelBP/M_Red" FILE="../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/M_Red.uasset" SILENT=true
+[2026.12.05-21.02.16:736][928]LogSavePackage: Moving output files for package: /Game/IA/LevelBP/M_Red
+[2026.12.05-21.02.16:736][928]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/M_RedF75BD3B8402BDE5E9875F3BCCEED1716.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/M_Red.uasset'
+[2026.12.05-21.02.16:752][928]LogFileHelpers: InternalPromptForCheckoutAndSave took 138.776 ms (total: 7.53 sec)
+[2026.12.05-21.02.16:854][928]LogContentValidation: Enabled validators:
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.02.16:854][928]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.02.16:854][928]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.02.16:854][928]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.02.16:854][928]AssetCheck: /Game/IA/LevelBP/M_Red Validating asset
+[2026.12.05-21.02.16:855][928]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.02.16:855][928]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.02.17:809][976]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.12.05-21.02.18:598][976]LogSlate: Window 'Save Content' being destroyed
+[2026.12.05-21.02.18:617][976]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.02.18:728][976]LogFileHelpers: Saving Package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-21.02.18:728][976]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/IA/LevelBP/BP_LocketDoor] ([2] browsable assets)...
+[2026.12.05-21.02.18:728][976]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/BP_LocketDoor]
+[2026.12.05-21.02.18:739][976]LogSavePackage: Moving output files for package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-21.02.18:740][976]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_LocketDoor23263C1845D9828A4FA2C283EA27EDB4.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/BP_LocketDoor.uasset'
+[2026.12.05-21.02.18:761][976]LogFileHelpers: InternalPromptForCheckoutAndSave took 144.281 ms (total: 7.67 sec)
+[2026.12.05-21.02.18:892][976]LogContentValidation: Enabled validators:
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.02.18:893][976]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.02.18:893][976]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.02.18:893][976]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.02.18:893][976]AssetCheck: /Game/IA/LevelBP/BP_LocketDoor Validating asset
+[2026.12.05-21.02.18:893][976]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.02.18:893][976]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.02.18:893][976]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.02.18:893][976]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.02.18:893][976]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.02.18:893][976]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.02.18:893][976]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.02.18:893][976]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.02.18:894][976]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.02.18:894][976]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: ================================================
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Total job queries 723, among them cache hits 110 (15.21%), DDC hits 391 (54.08%), Duplicates 38 (5.26%)
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Tracking 549 distinct input hashes that result in 389 distinct outputs (70.86%)
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: RAM used: 4.38 MiB of 819.20 MiB budget. Usage: 0.53%
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Shaders Compiled: 220
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Jobs assigned 220, completed 220 (100%)
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Average time worker was idle: 539.87 s
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Time job spent in pending queue: average 1.89 s, longest 13.25 s
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Job execution time: average 1.47 s, max 6.87 s
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Job life time (pending + execution): average 3.36 s, max 14.76
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Shader code size: total 1.763 MiB, numShaders 236, average 7.648 KiB, min 1.762 KiB, max 21.852 KiB
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 77.65 s
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Jobs were issued in 220 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Average processing rate: 2.83 jobs/sec
+[2026.12.05-21.04.40:562][759]LogShaderCompilers: Display: Total thread time: 239.514 s
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Total thread preprocess time: 26.553 s
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Percentage time preprocessing: 11.09%
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Effective parallelization: 3.08 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.385578
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   12 times, average 3.12 sec, max 4.41 sec, min 1.71 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   22 times, average 2.13 sec, max 3.20 sec, min 0.98 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:            TVelocityPS<EVelocityPassMode::Velocity_Standard> (compiled   11 times, average 1.62 sec, max 2.13 sec, min 0.90 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                                                 FDepthOnlyPS (compiled    5 times, average 1.50 sec, max 1.89 sec, min 0.87 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    2 times, average 1.13 sec, max 1.45 sec, min 0.82 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 19.54% of total time (compiled   22 times, average 2.13 sec, max 3.20 sec, min 0.98 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 16.16% of total time (compiled   47 times, average 0.82 sec, max 1.56 sec, min 0.40 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 15.65% of total time (compiled   12 times, average 3.12 sec, max 4.41 sec, min 1.71 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.12% of total time (compiled   35 times, average 0.69 sec, max 1.35 sec, min 0.30 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 9.85% of total time (compiled   39 times, average 0.61 sec, max 1.46 sec, min 0.32 sec)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: === Material stats ===
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Materials Translated:    196
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Material Total Translate Time: 0.28 s
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Material Translation Only: 0.13 s (46%)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: Material Cache Hits: 25 (13%)
+[2026.12.05-21.04.40:563][759]LogShaderCompilers: Display: ================================================
+[2026.12.05-21.07.24:767][149]LogBlueprint: Compiling Blueprint '/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter'
+[2026.12.05-21.07.24:998][149]LogUObjectHash: Compacting FUObjectHashTables data took   2.93ms
+[2026.12.05-21.07.25:818][177]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.07.25:905][177]LogFileHelpers: Saving Package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.07.25:906][177]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.12.05-21.07.25:991][177]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.12.05-21.07.25:991][177]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.12.05-21.07.26:013][177]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.07.26:014][177]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_ThirdPersonCharacter50F0241644817865A5E4B4A0B4B12A3E.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.12.05-21.07.26:026][177]LogFileHelpers: InternalPromptForCheckoutAndSave took 208.411 ms (total: 7.88 sec)
+[2026.12.05-21.07.26:123][177]LogContentValidation: Enabled validators:
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.07.26:124][177]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.07.26:124][177]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.07.26:124][177]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.07.26:124][177]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.12.05-21.07.26:124][177]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.07.26:124][177]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.07.47:030][549]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 16761.980469
+[2026.12.05-21.07.47:197][558]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-21.07.47:197][558]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16762.132812, Update Interval: 347.227997
+[2026.12.05-21.07.49:843][691]LogBlueprint: Compiling Blueprint '/Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor'
+[2026.12.05-21.07.49:960][691]LogUObjectHash: Compacting FUObjectHashTables data took   2.40ms
+[2026.12.05-21.07.50:649][723]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.07.50:732][723]LogFileHelpers: Saving Package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-21.07.50:734][723]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/IA/LevelBP/BP_LocketDoor] ([2] browsable assets)...
+[2026.12.05-21.07.50:807][723]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor]
+[2026.12.05-21.07.50:807][723]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/BP_LocketDoor]
+[2026.12.05-21.07.50:822][723]LogSavePackage: Moving output files for package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-21.07.50:824][723]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_LocketDoorF0219C6A4FC94E984CE74AB8F1FD4245.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/BP_LocketDoor.uasset'
+[2026.12.05-21.07.50:844][723]LogFileHelpers: InternalPromptForCheckoutAndSave took 195.364 ms (total: 8.08 sec)
+[2026.12.05-21.07.50:940][723]LogContentValidation: Enabled validators:
+[2026.12.05-21.07.50:940][723]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.07.50:940][723]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.07.50:940][723]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.07.50:940][723]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.07.50:940][723]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.07.50:940][723]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.07.50:940][723]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.07.50:941][723]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.07.50:941][723]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.07.50:941][723]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.07.50:941][723]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.07.50:941][723]AssetCheck: /Game/IA/LevelBP/BP_LocketDoor Validating asset
+[2026.12.05-21.07.50:941][723]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.07.50:941][723]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.08.37:538][860]LogUObjectHash: Compacting FUObjectHashTables data took   2.23ms
+[2026.12.05-21.08.37:545][860]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/IA/Levels/Aldea' took 0.100
+[2026.12.05-21.08.37:546][860]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/IA/LevelBP/BP_LocketDoor] ([2] browsable assets)...
+[2026.12.05-21.08.37:668][860]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor]
+[2026.12.05-21.08.37:669][860]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/BP_LocketDoor]
+[2026.12.05-21.08.37:683][860]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/IA/LevelBP/BP_LocketDoor_Auto7
+[2026.12.05-21.08.37:683][860]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_LocketDoor_Auto7F2B0E2434B4A7B67F24CFF8B5F623771.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Autosaves/Game/IA/LevelBP/BP_LocketDoor_Auto7.uasset'
+[2026.12.05-21.08.37:684][860]LogFileHelpers: Auto-saving content packages took 0.139
+[2026.12.05-21.09.01:144][ 69]LogEditorTransaction: Undo Move Node
+[2026.12.05-21.09.56:891][632]LogBlueprint: Compiling Blueprint '/Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor'
+[2026.12.05-21.09.57:039][632]LogUObjectHash: Compacting FUObjectHashTables data took   4.54ms
+[2026.12.05-21.09.57:643][656]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.09.57:729][656]LogFileHelpers: Saving Package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-21.09.57:729][656]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/IA/LevelBP/BP_LocketDoor] ([2] browsable assets)...
+[2026.12.05-21.09.57:815][656]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor]
+[2026.12.05-21.09.57:815][656]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/LevelBP/BP_LocketDoor]
+[2026.12.05-21.09.57:827][656]LogSavePackage: Moving output files for package: /Game/IA/LevelBP/BP_LocketDoor
+[2026.12.05-21.09.57:827][656]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_LocketDoor48BA249841F9329F80D3B29BDEA4208E.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/LevelBP/BP_LocketDoor.uasset'
+[2026.12.05-21.09.57:847][656]LogFileHelpers: InternalPromptForCheckoutAndSave took 204.006 ms (total: 8.28 sec)
+[2026.12.05-21.09.57:964][656]LogContentValidation: Enabled validators:
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.09.57:964][656]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.09.57:964][656]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.09.57:964][656]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.09.57:964][656]AssetCheck: /Game/IA/LevelBP/BP_LocketDoor Validating asset
+[2026.12.05-21.09.57:964][656]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.09.57:965][656]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.10.06:034][ 48]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor_C
+[2026.12.05-21.10.06:034][ 48]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor_C
+[2026.12.05-21.10.06:039][ 48]LogActorFactory: Actor Factory spawned Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor as actor: BP_LocketDoor_C /Game/IA/Levels/Aldea.Aldea:PersistentLevel.BP_LocketDoor_C_0
+[2026.12.05-21.10.06:047][ 48]LogActorFactory: Actor Factory spawned Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor as actor: BP_LocketDoor_C /Game/IA/Levels/Aldea.Aldea:PersistentLevel.BP_LocketDoor_C_0
+[2026.12.05-21.10.08:331][136]LogUObjectHash: Compacting FUObjectHashTables data took   2.24ms
+[2026.12.05-21.10.08:350][136]LogEditorActor: Deleted 0 Actors (0.088 secs)
+[2026.12.05-21.10.08:360][136]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor_C
+[2026.12.05-21.10.08:360][136]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor_C
+[2026.12.05-21.10.08:371][136]LogActorFactory: Actor Factory spawned Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor as actor: BP_LocketDoor_C /Game/IA/Levels/Aldea.Aldea:PersistentLevel.BP_LocketDoor_C_1
+[2026.12.05-21.10.08:377][136]LogActorFactory: Actor Factory spawned Blueprint /Game/IA/LevelBP/BP_LocketDoor.BP_LocketDoor as actor: BP_LocketDoor_C /Game/IA/Levels/Aldea.Aldea:PersistentLevel.BP_LocketDoor_C_1
+[2026.12.05-21.10.12:300][333]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.05-21.10.12:334][333]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.05-21.10.12:338][333]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.05-21.10.12:341][333]LogPlayLevel: Creating play world package: /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.10.12:382][333]LogPlayLevel: PIE: StaticDuplicateObject took: (0.040448s)
+[2026.12.05-21.10.12:382][333]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/IA/Levels/Aldea.Aldea to /Game/IA/Levels/UEDPIE_0_Aldea.Aldea (0.040889s)
+[2026.12.05-21.10.12:439][333]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2026.12.05-21.10.12:450][333]LogChaosDD: Creating Chaos Debug Draw Scene for world Aldea
+[2026.12.05-21.10.12:481][333]LogPlayLevel: PIE: World Init took: (0.031318s)
+[2026.12.05-21.10.12:482][333]LogAudio: Display: Creating Audio Device:                 Id: 21, Scope: Unique, Realtime: True
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.05-21.10.12:484][333]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.05-21.10.12:484][333]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.05-21.10.12:486][333]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.05-21.10.12:486][333]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.05-21.10.12:486][333]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.05-21.10.12:487][333]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.05-21.10.12:506][333]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.10.12:508][333]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.10.12:509][333]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.10.12:511][333]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.10.12:513][333]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Auriculares (Oculus Virtual Audio Device)'
+[2026.12.05-21.10.12:514][333]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.10.12:521][333]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.05-21.10.12:521][333]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.05-21.10.12:521][333]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.05-21.10.12:524][333]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.05-21.10.12:529][333]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 8, Wasapi render stream hardware supports num channels: 2
+[2026.12.05-21.10.12:529][333]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream: Initializing mono downmix buffer
+[2026.12.05-21.10.12:529][333]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.05-21.10.12:529][333]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=8 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.05-21.10.12:529][333]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.12.05-21.10.12:534][333]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.05-21.10.12:534][333]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.05-21.10.12:535][333]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.05-21.10.12:539][333]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=21
+[2026.12.05-21.10.12:543][333]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=21
+[2026.12.05-21.10.12:547][333]LogInit: FAudioDevice initialized with ID 21.
+[2026.12.05-21.10.12:547][333]LogAudio: Display: Audio Device (ID: 21) registered with world 'Aldea'.
+[2026.12.05-21.10.12:547][333]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 21
+[2026.12.05-21.10.12:558][333]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.10.12:568][333]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.05-21.10.12:588][333]LogWorld: Bringing World /Game/IA/Levels/UEDPIE_0_Aldea.Aldea up for play (max tick rate 60) at 2026.12.05-15.10.12
+[2026.12.05-21.10.12:605][333]LogWorld: Bringing up level for play took: 0.034107
+[2026.12.05-21.10.12:616][333]LogOnline: OSS: Created online subsystem instance for: :Context_42
+[2026.12.05-21.10.12:628][333]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.05-21.10.12:651][333]PIE: Server logged in
+[2026.12.05-21.10.12:655][333]PIE: Play in editor total start time 0.336 seconds.
+[2026.12.05-21.10.12:726][334]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.12:728][334]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.05-21.10.12:833][337]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.12:906][340]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.12:970][343]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.13:609][375]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.13:665][378]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.13:705][380]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:352][414]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:399][417]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:457][420]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:531][423]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:591][426]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:643][429]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:694][432]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:748][435]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:798][438]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:849][441]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:886][443]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.14:954][447]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.16:974][552]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:038][555]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:114][558]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:173][561]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:230][564]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:287][567]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:323][569]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:391][573]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:886][597]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:937][600]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.17:988][603]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:040][606]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:110][609]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:159][612]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:209][615]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:263][618]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:327][621]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:381][624]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:430][627]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:497][630]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:548][633]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:600][636]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:663][639]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:712][642]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:763][645]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:822][648]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:899][651]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:953][654]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.18:969][655]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.19:007][657]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.19:008][657]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.19:061][660]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:069][711]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:136][714]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:196][717]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:263][720]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:336][723]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:396][726]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:458][729]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:509][732]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:563][735]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:619][738]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:686][741]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:752][744]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:808][747]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:858][750]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:874][751]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.20:919][753]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:606][843]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:661][846]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:722][849]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:773][852]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:825][855]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:884][858]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:935][861]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:996][864]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.22:998][864]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:057][867]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:524][890]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:588][893]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:647][896]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:706][899]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:760][902]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:811][905]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:862][908]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:916][911]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.23:967][914]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:020][917]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:072][920]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:126][923]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:176][926]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:226][929]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:280][932]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:333][935]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:387][938]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:441][941]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:490][944]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:555][947]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:625][950]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:685][953]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:739][956]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:794][959]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:862][962]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:917][965]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.24:968][968]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:023][971]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:071][974]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:121][977]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:171][980]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:244][983]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:303][986]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:354][989]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:404][992]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:454][995]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:526][998]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:604][  1]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:672][  4]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:734][  7]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:807][ 10]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:856][ 13]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:906][ 16]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.25:970][ 19]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:026][ 22]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:075][ 25]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:129][ 28]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:180][ 31]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:233][ 34]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:282][ 37]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:332][ 40]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:386][ 43]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:440][ 46]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:517][ 49]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:570][ 52]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:634][ 55]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.26:677][ 57]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:401][ 96]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:459][ 99]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:507][102]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:559][105]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:626][108]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:682][111]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:735][114]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:798][117]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:856][120]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:910][123]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.27:960][126]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.28:016][129]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.28:076][132]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.28:131][135]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.28:148][136]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.28:189][138]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.28:233][140]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:050][232]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:104][235]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:160][238]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:220][241]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:272][244]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:331][247]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:391][250]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:440][253]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:490][256]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:568][259]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:632][262]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:688][265]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:745][268]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:794][271]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:846][274]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.30:916][278]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.31:633][319]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:166][343]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:238][346]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:298][349]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:362][352]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:417][355]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:452][357]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:470][358]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:520][361]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:575][364]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:638][367]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:687][370]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:736][373]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:791][376]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:844][379]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:897][382]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.32:956][385]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:009][388]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:067][391]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:141][394]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:194][397]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:254][400]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:304][403]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:358][406]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:413][409]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:463][412]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:524][415]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:571][418]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:626][421]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:677][424]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.10.33:709][424]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.10.33:709][424]LogWorld: BeginTearingDown for /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.10.33:711][424]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.05-21.10.33:718][424]LogWorld: UWorld::CleanupWorld for Aldea, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-21.10.33:720][424]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.10.33:737][424]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.05-21.10.33:750][424]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.10.33:810][424]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.10.33:813][424]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 21
+[2026.12.05-21.10.33:814][424]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=21, StreamState=4
+[2026.12.05-21.10.33:826][424]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.05-21.10.33:851][424]LogUObjectHash: Compacting FUObjectHashTables data took   2.11ms
+[2026.12.05-21.10.33:918][425]LogPlayLevel: Display: Destroying online subsystem :Context_42
+[2026.12.05-21.10.39:016][666]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.10.39:111][666]LogFileHelpers: Saving Map: /Game/IA/Levels/Aldea
+[2026.12.05-21.10.39:113][666]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/IA/Levels/Aldea] ([1] browsable assets)...
+[2026.12.05-21.10.39:113][666]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/Levels/Aldea]
+[2026.12.05-21.10.39:208][666]LogUObjectHash: Compacting FUObjectHashTables data took   2.52ms
+[2026.12.05-21.10.39:242][666]LogSavePackage: Moving output files for package: /Game/IA/Levels/Aldea
+[2026.12.05-21.10.39:242][666]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/AldeaD1C0DFCC411B67706A7774ADA840FCAD.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/Levels/Aldea.umap'
+[2026.12.05-21.10.39:276][666]LogFileHelpers: InternalPromptForCheckoutAndSave took 260.981 ms (total: 8.54 sec)
+[2026.12.05-21.10.39:370][666]LogContentValidation: Enabled validators:
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.10.39:370][666]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.10.39:370][666]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.10.39:370][666]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.10.39:370][666]AssetCheck: /Game/IA/Levels/Aldea Validating asset
+[2026.12.05-21.10.39:370][666]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.10.39:370][666]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.12.51:256][732]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.12.51:353][732]LogFileHelpers: Saving Package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.12.51:353][732]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.12.05-21.12.51:353][732]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.12.05-21.12.51:370][732]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.12.51:371][732]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_ThirdPersonCharacterACDEBD934FCF668B26179794BE1696FE.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.12.05-21.12.51:391][732]LogFileHelpers: InternalPromptForCheckoutAndSave took 134.711 ms (total: 8.68 sec)
+[2026.12.05-21.12.51:503][732]LogContentValidation: Enabled validators:
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.12.51:503][732]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.12.51:503][732]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.12.51:503][732]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.12.51:504][732]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.12.05-21.12.51:504][732]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.12.51:504][732]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.12.53:517][813]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.05-21.12.53:532][813]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.05-21.12.53:532][813]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.05-21.12.53:532][813]LogPlayLevel: Creating play world package: /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.12.53:546][813]LogPlayLevel: PIE: StaticDuplicateObject took: (0.013640s)
+[2026.12.05-21.12.53:546][813]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/IA/Levels/Aldea.Aldea to /Game/IA/Levels/UEDPIE_0_Aldea.Aldea (0.013726s)
+[2026.12.05-21.12.53:624][813]LogUObjectHash: Compacting FUObjectHashTables data took   2.62ms
+[2026.12.05-21.12.53:630][813]LogChaosDD: Creating Chaos Debug Draw Scene for world Aldea
+[2026.12.05-21.12.53:639][813]LogPlayLevel: PIE: World Init took: (0.008381s)
+[2026.12.05-21.12.53:639][813]LogAudio: Display: Creating Audio Device:                 Id: 22, Scope: Unique, Realtime: True
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.05-21.12.53:639][813]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.05-21.12.53:639][813]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.05-21.12.53:639][813]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.05-21.12.53:639][813]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.05-21.12.53:639][813]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.05-21.12.53:640][813]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.05-21.12.53:667][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.12.53:668][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.12.53:671][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.12.53:672][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.12.53:674][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Auriculares (Oculus Virtual Audio Device)'
+[2026.12.05-21.12.53:676][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.12.53:684][813]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.05-21.12.53:684][813]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.05-21.12.53:684][813]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.05-21.12.53:687][813]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.05-21.12.53:694][813]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 8, Wasapi render stream hardware supports num channels: 2
+[2026.12.05-21.12.53:694][813]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream: Initializing mono downmix buffer
+[2026.12.05-21.12.53:694][813]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.05-21.12.53:694][813]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=8 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.05-21.12.53:694][813]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.12.05-21.12.53:694][813]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.05-21.12.53:694][813]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.05-21.12.53:694][813]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.05-21.12.53:695][813]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=22
+[2026.12.05-21.12.53:699][813]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=22
+[2026.12.05-21.12.53:704][813]LogInit: FAudioDevice initialized with ID 22.
+[2026.12.05-21.12.53:704][813]LogAudio: Display: Audio Device (ID: 22) registered with world 'Aldea'.
+[2026.12.05-21.12.53:704][813]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 22
+[2026.12.05-21.12.53:705][813]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.12.53:711][813]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.05-21.12.53:725][813]LogWorld: Bringing World /Game/IA/Levels/UEDPIE_0_Aldea.Aldea up for play (max tick rate 60) at 2026.12.05-15.12.53
+[2026.12.05-21.12.53:727][813]LogWorld: Bringing up level for play took: 0.015687
+[2026.12.05-21.12.53:732][813]LogOnline: OSS: Created online subsystem instance for: :Context_43
+[2026.12.05-21.12.53:733][813]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.05-21.12.53:742][813]PIE: Server logged in
+[2026.12.05-21.12.53:746][813]PIE: Play in editor total start time 0.215 seconds.
+[2026.12.05-21.12.53:785][814]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.12.53:815][814]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.05-21.12.53:931][817]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.12.54:006][820]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.12.54:091][823]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.12.54:736][853]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.12.54:775][855]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.12.56:025][912]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.12.56:076][914]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.01:639][167]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.01:997][183]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.04:953][312]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.13.04:953][312]LogWorld: BeginTearingDown for /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.13.04:953][312]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.05-21.13.04:955][312]LogWorld: UWorld::CleanupWorld for Aldea, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-21.13.04:956][312]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.13.04:964][312]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.05-21.13.04:976][312]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.13.05:038][312]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.13.05:039][312]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 22
+[2026.12.05-21.13.05:040][312]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=22, StreamState=4
+[2026.12.05-21.13.05:052][312]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.05-21.13.05:065][312]LogUObjectHash: Compacting FUObjectHashTables data took   3.37ms
+[2026.12.05-21.13.05:141][313]LogPlayLevel: Display: Destroying online subsystem :Context_43
+[2026.12.05-21.13.42:154][855]LogBlueprint: Compiling Blueprint '/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter'
+[2026.12.05-21.13.42:299][855]LogUObjectHash: Compacting FUObjectHashTables data took   2.70ms
+[2026.12.05-21.13.42:947][871]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.13.43:038][871]LogFileHelpers: Saving Package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.13.43:038][871]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.12.05-21.13.43:063][871]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.12.05-21.13.43:063][871]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.12.05-21.13.43:083][871]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.13.43:083][871]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_ThirdPersonCharacter94F97F5749B11E2F2C67E996353CC88C.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.12.05-21.13.43:104][871]LogFileHelpers: InternalPromptForCheckoutAndSave took 157.929 ms (total: 8.83 sec)
+[2026.12.05-21.13.43:200][871]LogContentValidation: Enabled validators:
+[2026.12.05-21.13.43:200][871]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.13.43:200][871]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.13.43:200][871]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.13.43:200][871]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.13.43:200][871]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.13.43:201][871]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.13.43:201][871]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.13.43:201][871]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.13.43:201][871]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.13.43:201][871]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.13.43:201][871]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.13.43:201][871]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.12.05-21.13.43:201][871]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.13.43:201][871]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.13.44:484][935]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.05-21.13.44:501][935]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.05-21.13.44:501][935]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.05-21.13.44:502][935]LogPlayLevel: Creating play world package: /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.13.44:520][935]LogPlayLevel: PIE: StaticDuplicateObject took: (0.017679s)
+[2026.12.05-21.13.44:520][935]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/IA/Levels/Aldea.Aldea to /Game/IA/Levels/UEDPIE_0_Aldea.Aldea (0.017767s)
+[2026.12.05-21.13.44:579][935]LogUObjectHash: Compacting FUObjectHashTables data took   2.51ms
+[2026.12.05-21.13.44:582][935]LogChaosDD: Creating Chaos Debug Draw Scene for world Aldea
+[2026.12.05-21.13.44:586][935]LogPlayLevel: PIE: World Init took: (0.003622s)
+[2026.12.05-21.13.44:586][935]LogAudio: Display: Creating Audio Device:                 Id: 23, Scope: Unique, Realtime: True
+[2026.12.05-21.13.44:586][935]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.05-21.13.44:586][935]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.05-21.13.44:587][935]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.05-21.13.44:587][935]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.05-21.13.44:587][935]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.05-21.13.44:587][935]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.05-21.13.44:587][935]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.05-21.13.44:587][935]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.05-21.13.44:587][935]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.05-21.13.44:587][935]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.05-21.13.44:587][935]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.05-21.13.44:587][935]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.05-21.13.44:587][935]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.05-21.13.44:612][935]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.13.44:614][935]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.13.44:617][935]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.13.44:618][935]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.13.44:622][935]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Auriculares (Oculus Virtual Audio Device)'
+[2026.12.05-21.13.44:624][935]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.13.44:631][935]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.05-21.13.44:632][935]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.05-21.13.44:632][935]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.05-21.13.44:634][935]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.05-21.13.44:640][935]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 8, Wasapi render stream hardware supports num channels: 2
+[2026.12.05-21.13.44:640][935]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream: Initializing mono downmix buffer
+[2026.12.05-21.13.44:640][935]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.05-21.13.44:640][935]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=8 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.05-21.13.44:640][935]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.12.05-21.13.44:641][935]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.05-21.13.44:641][935]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.05-21.13.44:642][935]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.05-21.13.44:643][935]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=23
+[2026.12.05-21.13.44:647][935]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=23
+[2026.12.05-21.13.44:652][935]LogInit: FAudioDevice initialized with ID 23.
+[2026.12.05-21.13.44:652][935]LogAudio: Display: Audio Device (ID: 23) registered with world 'Aldea'.
+[2026.12.05-21.13.44:652][935]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 23
+[2026.12.05-21.13.44:652][935]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.13.44:658][935]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.05-21.13.44:669][935]LogWorld: Bringing World /Game/IA/Levels/UEDPIE_0_Aldea.Aldea up for play (max tick rate 60) at 2026.12.05-15.13.44
+[2026.12.05-21.13.44:671][935]LogWorld: Bringing up level for play took: 0.013060
+[2026.12.05-21.13.44:676][935]LogOnline: OSS: Created online subsystem instance for: :Context_44
+[2026.12.05-21.13.44:677][935]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.05-21.13.44:682][935]PIE: Server logged in
+[2026.12.05-21.13.44:686][935]PIE: Play in editor total start time 0.185 seconds.
+[2026.12.05-21.13.44:726][936]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.44:751][936]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.05-21.13.44:844][939]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.44:895][942]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.44:951][945]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.45:589][976]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.45:640][979]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.45:689][982]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.45:760][986]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:423][ 18]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:487][ 21]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:545][ 24]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:599][ 27]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:654][ 30]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:705][ 33]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:763][ 36]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:815][ 39]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:848][ 41]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.46:921][ 45]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.48:935][148]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.48:990][151]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:042][154]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:092][157]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:146][160]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:198][163]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:257][166]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:332][169]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:372][171]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:454][175]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:878][196]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.49:941][199]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:005][202]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:064][205]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:116][208]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:171][211]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:223][214]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:273][217]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:325][220]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:374][223]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:428][226]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:475][229]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:526][232]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:583][235]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:648][238]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:717][241]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:777][244]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:826][247]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:882][250]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:940][253]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:957][254]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.50:991][256]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.51:073][260]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.52:949][353]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:007][356]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:275][370]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:324][373]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:375][376]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:441][379]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:502][382]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:556][385]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:609][388]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:659][391]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:709][394]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:762][397]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:821][400]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:871][403]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:923][406]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.53:972][409]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:023][412]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:072][415]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:123][418]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:174][421]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:241][424]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:292][427]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:342][430]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:397][433]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:398][433]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.54:448][436]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:169][472]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:229][475]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:295][478]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:353][481]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:406][484]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:458][487]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:523][490]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:581][493]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:638][496]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:700][499]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:754][502]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:804][505]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:867][508]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:922][511]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.55:967][513]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:252][526]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:313][529]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:363][532]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:420][535]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:475][538]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:536][541]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:593][544]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:646][547]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:698][550]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:745][553]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:798][556]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:854][559]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:906][562]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.56:959][565]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:009][568]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:059][571]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:108][574]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:161][577]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:225][580]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:275][583]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:325][586]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:376][589]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:426][592]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:498][595]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:556][598]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:607][601]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:662][604]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:712][607]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:777][610]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:836][613]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:912][616]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.57:975][619]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:034][622]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:115][626]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:167][629]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:231][632]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:297][635]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:366][638]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:432][641]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:501][644]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:566][647]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:626][650]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:673][653]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:789][656]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:841][659]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:897][662]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.58:978][665]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:041][668]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:111][671]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:161][674]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:162][674]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:216][677]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:417][687]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:556][694]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:612][697]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:668][700]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:717][703]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:771][706]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:822][709]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:875][712]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:924][715]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.13.59:980][718]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:038][721]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:097][724]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:155][727]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:206][730]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:256][733]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:306][736]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:357][739]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:392][741]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.00:464][745]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:541][801]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:622][804]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:681][807]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:742][810]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:815][813]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:879][816]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:937][819]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.01:987][822]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:044][825]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:102][828]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:165][831]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:231][834]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:282][837]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:340][840]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:395][843]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:452][846]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:515][849]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:565][852]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:617][855]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:687][858]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:744][861]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:802][864]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:863][867]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:911][870]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.02:966][873]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:015][876]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:073][879]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:133][882]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:195][885]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:266][888]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:323][891]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:380][894]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:430][897]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:487][900]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:538][903]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:589][906]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:645][909]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:714][912]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:770][915]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:824][918]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:888][921]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:944][924]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.03:997][927]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.04:051][930]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.04:105][933]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.04:184][937]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:091][981]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:592][  4]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:647][  7]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:713][ 10]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:779][ 13]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:839][ 16]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:902][ 19]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.05:951][ 22]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:008][ 25]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:086][ 28]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:140][ 31]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:196][ 34]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:253][ 37]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:306][ 40]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:353][ 43]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:404][ 46]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:456][ 49]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:506][ 52]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:556][ 55]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:613][ 58]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:675][ 61]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:723][ 64]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:774][ 67]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:824][ 70]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:880][ 73]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:881][ 73]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:931][ 76]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.06:985][ 79]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:042][ 82]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:092][ 85]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:155][ 88]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:204][ 91]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:269][ 94]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:326][ 97]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:375][100]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:424][103]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:475][106]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:524][109]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:583][112]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:658][115]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:722][118]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:772][121]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:829][124]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.07:913][126]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.14.07:913][126]LogWorld: BeginTearingDown for /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.14.07:913][126]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.05-21.14.07:915][126]LogWorld: UWorld::CleanupWorld for Aldea, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-21.14.07:916][126]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.14.07:924][126]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.05-21.14.07:938][126]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.14.08:009][126]LogAudio: Display: Audio Device unregistered from world 'Aldea'.
+[2026.12.05-21.14.08:010][126]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 23
+[2026.12.05-21.14.08:011][126]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=23, StreamState=4
+[2026.12.05-21.14.08:026][126]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.05-21.14.08:032][126]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.14.08:041][126]LogUObjectHash: Compacting FUObjectHashTables data took   2.78ms
+[2026.12.05-21.14.08:133][127]LogPlayLevel: Display: Destroying online subsystem :Context_44
+[2026.12.05-21.14.17:990][632]LogBlueprint: Compiling Blueprint '/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter'
+[2026.12.05-21.14.18:128][632]LogUObjectHash: Compacting FUObjectHashTables data took   2.06ms
+[2026.12.05-21.14.18:810][656]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-21.14.18:883][656]LogFileHelpers: Saving Package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.14.18:883][656]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.12.05-21.14.18:898][656]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.12.05-21.14.18:899][656]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.12.05-21.14.18:913][656]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.05-21.14.18:914][656]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_ThirdPersonCharacter8FB06F994A63FCECF3A41BAFCBF50953.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.12.05-21.14.18:930][656]LogFileHelpers: InternalPromptForCheckoutAndSave took 120.899 ms (total: 8.95 sec)
+[2026.12.05-21.14.19:035][656]LogContentValidation: Enabled validators:
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-21.14.19:036][656]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-21.14.19:036][656]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.05-21.14.19:036][656]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-21.14.19:036][656]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.12.05-21.14.19:036][656]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-21.14.19:036][656]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-21.14.20:060][701]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.05-21.14.20:078][701]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.05-21.14.20:080][701]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.05-21.14.20:084][701]LogPlayLevel: Creating play world package: /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.14.20:100][701]LogPlayLevel: PIE: StaticDuplicateObject took: (0.015346s)
+[2026.12.05-21.14.20:100][701]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/IA/Levels/Aldea.Aldea to /Game/IA/Levels/UEDPIE_0_Aldea.Aldea (0.015620s)
+[2026.12.05-21.14.20:168][701]LogUObjectHash: Compacting FUObjectHashTables data took   2.56ms
+[2026.12.05-21.14.20:174][701]LogChaosDD: Creating Chaos Debug Draw Scene for world Aldea
+[2026.12.05-21.14.20:178][701]LogPlayLevel: PIE: World Init took: (0.003863s)
+[2026.12.05-21.14.20:178][701]LogAudio: Display: Creating Audio Device:                 Id: 24, Scope: Unique, Realtime: True
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.05-21.14.20:178][701]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.05-21.14.20:178][701]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.05-21.14.20:178][701]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.05-21.14.20:178][701]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.05-21.14.20:178][701]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.05-21.14.20:178][701]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.05-21.14.20:203][701]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.14.20:205][701]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.14.20:207][701]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Altavoces (Realtek(R) Audio)'
+[2026.12.05-21.14.20:209][701]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.14.20:211][701]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Auriculares (Oculus Virtual Audio Device)'
+[2026.12.05-21.14.20:213][701]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Varios micrófonos (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.05-21.14.20:222][701]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.05-21.14.20:222][701]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.05-21.14.20:222][701]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.05-21.14.20:223][701]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.05-21.14.20:229][701]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 8, Wasapi render stream hardware supports num channels: 2
+[2026.12.05-21.14.20:229][701]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream: Initializing mono downmix buffer
+[2026.12.05-21.14.20:229][701]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.05-21.14.20:229][701]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=8 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.05-21.14.20:229][701]LogAudioMixer: Display: Using Audio Hardware Device Altavoces (Realtek(R) Audio)
+[2026.12.05-21.14.20:230][701]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.05-21.14.20:230][701]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.05-21.14.20:230][701]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.05-21.14.20:232][701]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=8, Samples=8192, InstanceID=24
+[2026.12.05-21.14.20:236][701]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=24
+[2026.12.05-21.14.20:240][701]LogInit: FAudioDevice initialized with ID 24.
+[2026.12.05-21.14.20:240][701]LogAudio: Display: Audio Device (ID: 24) registered with world 'Aldea'.
+[2026.12.05-21.14.20:241][701]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 24
+[2026.12.05-21.14.20:241][701]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.14.20:247][701]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.05-21.14.20:261][701]LogWorld: Bringing World /Game/IA/Levels/UEDPIE_0_Aldea.Aldea up for play (max tick rate 60) at 2026.12.05-15.14.20
+[2026.12.05-21.14.20:263][701]LogWorld: Bringing up level for play took: 0.015385
+[2026.12.05-21.14.20:268][701]LogOnline: OSS: Created online subsystem instance for: :Context_45
+[2026.12.05-21.14.20:269][701]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.05-21.14.20:275][701]PIE: Server logged in
+[2026.12.05-21.14.20:279][701]PIE: Play in editor total start time 0.2 seconds.
+[2026.12.05-21.14.20:324][702]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.20:349][702]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.05-21.14.20:449][705]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.20:511][708]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.20:587][711]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.21:222][745]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.21:273][748]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.21:342][752]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.21:965][786]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:016][789]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:075][792]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:137][795]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:193][798]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:251][801]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:299][804]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:350][807]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:417][810]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:464][813]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:465][813]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.22:516][816]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:539][919]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:590][922]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:640][925]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:693][928]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:751][931]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:816][934]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:867][937]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:883][938]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.24:926][940]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:460][969]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:532][972]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:588][975]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:635][978]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:707][981]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:772][984]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:830][987]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:884][990]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.25:952][993]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:029][996]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:103][999]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:165][  2]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:234][  5]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:317][  8]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:383][ 11]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:450][ 14]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:476][ 15]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:520][ 17]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:521][ 17]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.26:590][ 20]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:567][ 66]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:632][ 69]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:699][ 72]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:771][ 75]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:829][ 78]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:889][ 81]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:939][ 84]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.27:992][ 87]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:057][ 90]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:117][ 93]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:177][ 96]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:234][ 99]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:288][102]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:345][105]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:413][108]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:475][111]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:530][114]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:531][114]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:583][117]LogBlueprintUserMessages: [BTT_UsarSmartObject_C_0] CLAIM VALIDO
+[2026.12.05-21.14.28:932][134]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.14.28:932][134]LogWorld: BeginTearingDown for /Game/IA/Levels/UEDPIE_0_Aldea
+[2026.12.05-21.14.28:932][134]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.05-21.14.28:934][134]LogWorld: UWorld::CleanupWorld for Aldea, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-21.14.28:936][134]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.14.28:943][134]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.05-21.14.28:955][134]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-21.14.29:017][134]LogAudio: Display: Audio Device unregistered from world 'Aldea'.
+[2026.12.05-21.14.29:018][134]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 24
+[2026.12.05-21.14.29:019][134]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=24, StreamState=4
+[2026.12.05-21.14.29:030][134]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.05-21.14.29:034][134]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.05-21.14.29:041][134]LogUObjectHash: Compacting FUObjectHashTables data took   2.25ms
+[2026.12.05-21.14.29:113][135]LogPlayLevel: Display: Destroying online subsystem :Context_45
+[2026.12.05-21.14.30:751][208]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 17165.605469
+[2026.12.05-21.14.30:977][214]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.05-21.14.30:977][214]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 17165.796875, Update Interval: 303.999146
+[2026.12.05-21.14.32:050][260]Cmd: SELECT NONE
