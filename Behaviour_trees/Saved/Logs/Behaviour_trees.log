@@ -6297,3 +6297,93 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.06-04.40.49:114][596]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/IA/Zombie_AI/Zombie_Running_Auto8
 [2026.12.06-04.40.49:114][596]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Zombie_Running_Auto8AD9800044789E90652CB05BE7C3C61E6.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Autosaves/Game/IA/Zombie_AI/Zombie_Running_Auto8.uasset'
 [2026.12.06-04.40.49:115][596]LogFileHelpers: Auto-saving content packages took 0.353
+[2026.12.06-04.42.09:185][837]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 9115.352539
+[2026.12.06-04.42.10:183][840]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.06-04.42.10:183][840]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 9116.015625, Update Interval: 307.734619
+[2026.12.06-04.45.34:226][554]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.06-04.45.34:316][554]LogFileHelpers: Saving Package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.06-04.45.34:316][554]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.12.06-04.45.34:316][554]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.12.06-04.45.34:333][554]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.12.06-04.45.34:333][554]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/BP_ThirdPersonCharacter5C15FE5A4320DF4035E129A90145CDBD.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.12.06-04.45.34:351][554]LogFileHelpers: InternalPromptForCheckoutAndSave took 124.266 ms (total: 4.40 sec)
+[2026.12.06-04.45.34:460][554]LogContentValidation: Enabled validators:
+[2026.12.06-04.45.34:460][554]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.06-04.45.34:460][554]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.06-04.45.34:460][554]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.06-04.45.34:460][554]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.06-04.45.34:461][554]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.06-04.45.34:461][554]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.06-04.45.34:461][554]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.06-04.45.34:461][554]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.06-04.45.34:461][554]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.06-04.45.34:461][554]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.06-04.45.34:461][554]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.06-04.45.34:461][554]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.12.06-04.45.34:461][554]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.06-04.45.34:461][554]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.06-04.45.34:462][554]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.06-04.45.36:214][647]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2026.12.06-04.45.37:047][647]LogSlate: Window 'Save Content' being destroyed
+[2026.12.06-04.45.37:066][647]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.06-04.45.37:186][647]LogFileHelpers: Saving Package: /Game/IA/Zombie_AI/Parasite_L_Starkie
+[2026.12.06-04.45.37:187][647]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/IA/Zombie_AI/Parasite_L_Starkie] ([1] browsable assets)...
+[2026.12.06-04.45.37:187][647]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/Zombie_AI/Parasite_L_Starkie]
+[2026.12.06-04.45.37:209][647]LogSavePackage: Moving output files for package: /Game/IA/Zombie_AI/Parasite_L_Starkie
+[2026.12.06-04.45.37:209][647]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Parasite_L_StarkieA76EA2084E34CC21314B429EA9F75921.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/Zombie_AI/Parasite_L_Starkie.uasset'
+[2026.12.06-04.45.37:224][647]LogFileHelpers: Saving Package: /Game/IA/Zombie_AI/Parasite_L_Starkie_Anim
+[2026.12.06-04.45.37:224][647]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/IA/Zombie_AI/Parasite_L_Starkie_Anim] ([1] browsable assets)...
+[2026.12.06-04.45.37:225][647]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/Zombie_AI/Parasite_L_Starkie_Anim]
+[2026.12.06-04.45.37:237][647]LogSavePackage: Moving output files for package: /Game/IA/Zombie_AI/Parasite_L_Starkie_Anim
+[2026.12.06-04.45.37:237][647]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Parasite_L_Starkie_AnimAE22257342999F1B6C93189AABE16959.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/Zombie_AI/Parasite_L_Starkie_Anim.uasset'
+[2026.12.06-04.45.37:243][647]LogFileHelpers: Saving Package: /Game/IA/Zombie_AI/Parasite_L_Starkie_Skeleton
+[2026.12.06-04.45.37:243][647]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/IA/Zombie_AI/Parasite_L_Starkie_Skeleton] ([1] browsable assets)...
+[2026.12.06-04.45.37:243][647]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/Zombie_AI/Parasite_L_Starkie_Skeleton]
+[2026.12.06-04.45.37:247][647]LogSavePackage: Moving output files for package: /Game/IA/Zombie_AI/Parasite_L_Starkie_Skeleton
+[2026.12.06-04.45.37:247][647]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Parasite_L_Starkie_SkeletonE360D1664E391C9FF6173592B20257CC.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/Zombie_AI/Parasite_L_Starkie_Skeleton.uasset'
+[2026.12.06-04.45.37:250][647]LogFileHelpers: Saving Package: /Game/IA/Zombie_AI/Zombie_Idle
+[2026.12.06-04.45.37:251][647]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/IA/Zombie_AI/Zombie_Idle] ([1] browsable assets)...
+[2026.12.06-04.45.37:251][647]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/Zombie_AI/Zombie_Idle]
+[2026.12.06-04.45.37:261][647]LogSavePackage: Moving output files for package: /Game/IA/Zombie_AI/Zombie_Idle
+[2026.12.06-04.45.37:261][647]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Zombie_Idle7C49A2614074A0F8BF0E10A76FFFDE99.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/Zombie_AI/Zombie_Idle.uasset'
+[2026.12.06-04.45.37:265][647]LogFileHelpers: Saving Package: /Game/IA/Zombie_AI/Zombie_Running
+[2026.12.06-04.45.37:265][647]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/IA/Zombie_AI/Zombie_Running] ([1] browsable assets)...
+[2026.12.06-04.45.37:265][647]OBJ SavePackage: Finished generating thumbnails for package [/Game/IA/Zombie_AI/Zombie_Running]
+[2026.12.06-04.45.37:278][647]LogSavePackage: Moving output files for package: /Game/IA/Zombie_AI/Zombie_Running
+[2026.12.06-04.45.37:279][647]LogSavePackage: Moving '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/Zombie_RunningF64ACEBC48AC113D5B1DF689EA4CDC2E.tmp' to '../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Content/IA/Zombie_AI/Zombie_Running.uasset'
+[2026.12.06-04.45.37:310][647]LogFileHelpers: InternalPromptForCheckoutAndSave took 244.064 ms (total: 4.65 sec)
+[2026.12.06-04.45.37:426][647]LogContentValidation: Enabled validators:
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.06-04.45.37:426][647]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.06-04.45.37:426][647]LogContentValidation: Display: Starting to validate 5 assets (0 associated objects such as actors)
+[2026.12.06-04.45.37:426][647]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.06-04.45.37:427][647]AssetCheck: /Game/IA/Zombie_AI/Parasite_L_Starkie Validating asset
+[2026.12.06-04.45.37:427][647]AssetCheck: /Game/IA/Zombie_AI/Parasite_L_Starkie_Anim Validating asset
+[2026.12.06-04.45.37:427][647]AssetCheck: /Game/IA/Zombie_AI/Parasite_L_Starkie_Skeleton Validating asset
+[2026.12.06-04.45.37:427][647]AssetCheck: /Game/IA/Zombie_AI/Zombie_Idle Validating asset
+[2026.12.06-04.45.37:427][647]AssetCheck: /Game/IA/Zombie_AI/Zombie_Running Validating asset
+[2026.12.06-04.45.37:427][647]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 5
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.06-04.45.37:427][647]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.06-04.45.37:479][647]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Emiliano/OneDrive/Documentos/GitHub/Motores_Comerciales/Behaviour_trees/Saved/SourceControl/UncontrolledChangelists.json
